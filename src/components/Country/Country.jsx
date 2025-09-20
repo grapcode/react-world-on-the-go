@@ -7,17 +7,17 @@ const Country = ({ country, handleVisitedCountries, handleVisitedFlag }) => {
   //   console.log(handleVisitedCountries);
 
   const handleVisited = () => {
-    // basic system
+    //✔️ basic system 01
     // if (visited) {
     //   setVisited(false);
     // } else {
     //   setVisited(true);
     // }
 
-    // second system
+    //✔️ second system 02
     // setVisited(visited ? false : true);
 
-    // third system
+    //✔️ third system 03
     setVisited(!visited);
 
     //⚡ visited btn

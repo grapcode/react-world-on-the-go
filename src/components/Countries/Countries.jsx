@@ -22,12 +22,14 @@ const Countries = ({ countriesPromise }) => {
     setVisitedFlags(newVisitedFlags);
   };
 
+  // ⚡  first v1
   const countriesData = use(countriesPromise);
   const countries = countriesData.countries;
 
   return (
     <div>
       <h1>Hello BD {countries.length}</h1>
+
       <h3>Total Country Visited: {visitedCountries.length}</h3>
       <h3>Total Flag visited: {visitedFlags.length}</h3>
 
